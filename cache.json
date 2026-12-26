@@ -292,6 +292,16 @@
           "imageUrl": null
         },
         {
+          "id": "https://www.producthunt.com/products/things",
+          "author": null,
+          "description": "Discussion\n            |\n            Link",
+          "link": "https://www.producthunt.com/products/things",
+          "publishedOn": "2026-12-22T18:59:34.000Z",
+          "wordCount": null,
+          "title": "Things MCP",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.producthunt.com/products/sparescope",
           "author": null,
           "description": "Discussion\n            |\n            Link",
@@ -302,23 +312,43 @@
           "imageUrl": null
         },
         {
-          "id": "https://www.producthunt.com/products/speechless-2",
+          "id": "https://www.producthunt.com/products/hnpeek",
           "author": null,
           "description": "Discussion\n            |\n            Link",
-          "link": "https://www.producthunt.com/products/speechless-2",
-          "publishedOn": "2026-12-22T13:45:16.000Z",
+          "link": "https://www.producthunt.com/products/hnpeek",
+          "publishedOn": "2026-12-22T12:57:08.000Z",
           "wordCount": null,
-          "title": "Speechless",
+          "title": "HNPeek",
           "imageUrl": null
         },
         {
-          "id": "https://www.producthunt.com/products/cherrypick-2",
+          "id": "https://www.producthunt.com/products/perplexity-ai",
           "author": null,
           "description": "Discussion\n            |\n            Link",
-          "link": "https://www.producthunt.com/products/cherrypick-2",
-          "publishedOn": "2026-12-22T13:29:56.000Z",
+          "link": "https://www.producthunt.com/products/perplexity-ai",
+          "publishedOn": "2026-12-22T12:40:21.000Z",
           "wordCount": null,
-          "title": "Cherrypick",
+          "title": "Perplexity Search API",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.producthunt.com/products/starship-tracker",
+          "author": null,
+          "description": "Discussion\n            |\n            Link",
+          "link": "https://www.producthunt.com/products/starship-tracker",
+          "publishedOn": "2026-12-22T11:56:36.000Z",
+          "wordCount": null,
+          "title": "Starship Tracker",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.producthunt.com/products/claude",
+          "author": null,
+          "description": "Discussion\n            |\n            Link",
+          "link": "https://www.producthunt.com/products/claude",
+          "publishedOn": "2026-12-22T06:55:12.000Z",
+          "wordCount": null,
+          "title": "Claude 3D Builds",
           "imageUrl": null
         },
         {
@@ -342,6 +372,16 @@
           "imageUrl": null
         },
         {
+          "id": "https://www.producthunt.com/products/mistral-7b",
+          "author": null,
+          "description": "Discussion\n            |\n            Link",
+          "link": "https://www.producthunt.com/products/mistral-7b",
+          "publishedOn": "2026-12-21T16:03:01.000Z",
+          "wordCount": null,
+          "title": "Mistral 5",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.producthunt.com/products/diffkind",
           "author": null,
           "description": "Discussion\n            |\n            Link",
@@ -362,36 +402,6 @@
           "imageUrl": null
         },
         {
-          "id": "https://www.producthunt.com/products/tesla-dive",
-          "author": null,
-          "description": "Discussion\n            |\n            Link",
-          "link": "https://www.producthunt.com/products/tesla-dive",
-          "publishedOn": "2026-12-19T22:43:19.000Z",
-          "wordCount": null,
-          "title": "Tesla Dive",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.producthunt.com/products/muse-by-meta",
-          "author": null,
-          "description": "Discussion\n            |\n            Link",
-          "link": "https://www.producthunt.com/products/muse-by-meta",
-          "publishedOn": "2026-12-19T13:15:18.000Z",
-          "wordCount": null,
-          "title": "Muse Glimmer 1.5",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.producthunt.com/products/edie",
-          "author": null,
-          "description": "Discussion\n            |\n            Link",
-          "link": "https://www.producthunt.com/products/edie",
-          "publishedOn": "2026-12-18T10:21:38.000Z",
-          "wordCount": null,
-          "title": "edie",
-          "imageUrl": null
-        },
-        {
           "id": "https://www.producthunt.com/products/key-weave",
           "author": null,
           "description": "Discussion\n            |\n            Link",
@@ -402,16 +412,6 @@
           "imageUrl": null
         },
         {
-          "id": "https://www.producthunt.com/products/yolearn-voice-tutor",
-          "author": null,
-          "description": "Discussion\n            |\n            Link",
-          "link": "https://www.producthunt.com/products/yolearn-voice-tutor",
-          "publishedOn": "2026-12-18T01:03:13.000Z",
-          "wordCount": null,
-          "title": "YoLearn Live Tutor",
-          "imageUrl": null
-        },
-        {
           "id": "https://www.producthunt.com/products/langchain",
           "author": null,
           "description": "Discussion\n            |\n            Link",
@@ -419,6 +419,16 @@
           "publishedOn": "2026-12-16T17:46:47.000Z",
           "wordCount": null,
           "title": "LangChain raven-1",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.producthunt.com/products/axiomhq",
+          "author": null,
+          "description": "Discussion\n            |\n            Link",
+          "link": "https://www.producthunt.com/products/axiomhq",
+          "publishedOn": "2026-12-15T22:21:44.000Z",
+          "wordCount": null,
+          "title": "Axiom MCP",
           "imageUrl": null
         },
         {
@@ -479,16 +489,6 @@
           "publishedOn": "2026-12-10T08:46:55.000Z",
           "wordCount": null,
           "title": "Artefakte",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.producthunt.com/products/gentlemail",
-          "author": null,
-          "description": "Discussion\n            |\n            Link",
-          "link": "https://www.producthunt.com/products/gentlemail",
-          "publishedOn": "2026-12-08T17:59:57.000Z",
-          "wordCount": null,
-          "title": "GentleMail",
           "imageUrl": null
         },
         {
