@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-30T08:56:15.324Z</id>
+    <id>urn:2026-12-30T16:48:38.095Z</id>
     <title>web3::cave</title>
-    <updated>2026-12-30T08:56:15.324Z</updated>
+    <updated>2026-12-30T16:48:38.095Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
     <entry>
@@ -354,7 +354,7 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Jife]]></title>
+        <title type="html"><![CDATA[Jife for Google TV]]></title>
         <id>https://www.producthunt.com/products/jife</id>
         <link href="https://www.producthunt.com/products/jife"/>
         <updated>2026-12-28T09:30:53.000Z</updated>
@@ -378,10 +378,10 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Claude Saved Logins]]></title>
-        <id>https://www.producthunt.com/products/claude</id>
-        <link href="https://www.producthunt.com/products/claude"/>
-        <updated>2026-12-27T19:10:47.000Z</updated>
+        <title type="html"><![CDATA[Willow Notetaker for iOS]]></title>
+        <id>https://www.producthunt.com/products/willow-voice</id>
+        <link href="https://www.producthunt.com/products/willow-voice"/>
+        <updated>2026-12-28T06:49:33.000Z</updated>
         <summary type="html"><![CDATA[Discussion
             |
             Link]]></summary>
@@ -390,10 +390,22 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Claude Cross-Project Messaging]]></title>
+        <title type="html"><![CDATA[ZigZag]]></title>
+        <id>https://www.producthunt.com/products/zigzag-28f0d01e-cc3f-4e24-86c9-e98fb61b37df</id>
+        <link href="https://www.producthunt.com/products/zigzag-28f0d01e-cc3f-4e24-86c9-e98fb61b37df"/>
+        <updated>2026-12-28T06:19:57.000Z</updated>
+        <summary type="html"><![CDATA[Discussion
+            |
+            Link]]></summary>
+        <author>
+            <name>Product Hunt — The best new products, every day</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Claude Saved Logins]]></title>
         <id>https://www.producthunt.com/products/claude</id>
         <link href="https://www.producthunt.com/products/claude"/>
-        <updated>2026-12-27T18:41:48.000Z</updated>
+        <updated>2026-12-27T19:10:47.000Z</updated>
         <summary type="html"><![CDATA[Discussion
             |
             Link]]></summary>
@@ -510,18 +522,6 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[AI Engineering from Scratch]]></title>
-        <id>https://www.producthunt.com/products/ai-engineering-from-scratch</id>
-        <link href="https://www.producthunt.com/products/ai-engineering-from-scratch"/>
-        <updated>2026-12-18T12:41:32.000Z</updated>
-        <summary type="html"><![CDATA[Discussion
-            |
-            Link]]></summary>
-        <author>
-            <name>Product Hunt — The best new products, every day</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Mito Upload Your Existing Labs]]></title>
         <id>https://www.producthunt.com/products/mito-health</id>
         <link href="https://www.producthunt.com/products/mito-health"/>
@@ -534,10 +534,10 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Perplexity Guardian 1 Decider]]></title>
-        <id>https://www.producthunt.com/products/perplexity-ai</id>
-        <link href="https://www.producthunt.com/products/perplexity-ai"/>
-        <updated>2026-12-16T19:43:11.000Z</updated>
+        <title type="html"><![CDATA[World Model for Agentic Commerce]]></title>
+        <id>https://www.producthunt.com/products/gordon-world-model</id>
+        <link href="https://www.producthunt.com/products/gordon-world-model"/>
+        <updated>2026-12-17T14:44:32.000Z</updated>
         <summary type="html"><![CDATA[Discussion
             |
             Link]]></summary>
@@ -546,10 +546,10 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Raycast Widgets]]></title>
-        <id>https://www.producthunt.com/products/raycast</id>
-        <link href="https://www.producthunt.com/products/raycast"/>
-        <updated>2026-12-12T16:56:37.000Z</updated>
+        <title type="html"><![CDATA[Perplexity Guardian 1 Decider]]></title>
+        <id>https://www.producthunt.com/products/perplexity-ai</id>
+        <link href="https://www.producthunt.com/products/perplexity-ai"/>
+        <updated>2026-12-16T19:43:11.000Z</updated>
         <summary type="html"><![CDATA[Discussion
             |
             Link]]></summary>
